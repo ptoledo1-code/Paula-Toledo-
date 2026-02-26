@@ -1,0 +1,58 @@
+html{
+    background-color: antiquewhite;
+}
+body{
+    width: 600px;
+    margin: 0 auto;
+    background-color: azure;
+    padding: 0 20px 20px 20px;
+    border: 5px solid rgb(255, 255, 255);
+}
+h1{
+    margin: 0;
+    padding: 20px 0;
+    color: #ee4c4c;
+    font-family: Cambria;
+    font-style: italic;
+    text-align: center;
+    text-shadow: 3px 3px 1px black;
+}
+a{
+    color: blueviolet;
+    font-family: Cambria;
+    font-style: oblique;
+    text-align: center;
+}
+
+p{
+    color: black;
+    font-family: Georgia;
+    font-style: normal;
+    text-align: justify;
+}
+h3{
+     color: brown;
+    font-family: Georgia;
+    font-style: normal;
+    text-align: justify;
+}
+h2{
+     color: brown;
+    font-family: Georgia;
+    font-style: normal;
+    text-align: justify;
+}
+img{
+        display: block;
+        margin: 0 auto;
+        height: 500px;
+        width: 400px;
+        border: 3px solid purple;
+}
+
+li{
+    color: black;
+    font-family: Georgia;
+    font-style: normal;
+    text-align: justify;
+}
